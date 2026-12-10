@@ -1,0 +1,10 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+*.ods
+*.xlsx
+*.xls
+*.csv
+node_modules/
