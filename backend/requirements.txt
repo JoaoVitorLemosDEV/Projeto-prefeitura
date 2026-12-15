@@ -6,5 +6,6 @@ pandas
 odfpy
 openpyxl
 python-jose[cryptography]
-passlib[bcrypt]
+bcrypt
+email-validator
 python-dotenv
